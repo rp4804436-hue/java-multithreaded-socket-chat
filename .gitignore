@@ -1,0 +1,15 @@
+# Exclude compiled bytecode output directories
+*.class
+out/
+bin/
+target/
+
+# Exclude local environment logs
+logs/*.log
+
+# IDE Specific metadata configurations
+.idea/
+*.iml
+.classpath
+.project
+.settings/
